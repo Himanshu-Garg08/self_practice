@@ -1,5 +1,5 @@
-import numpy as np
-import matplotlib.pyplot as plt
+# import numpy as np
+# import matplotlib.pyplot as plt
 
 
-print(np.arange(0, 100, 10))
+# print(np.arange(0, 100, 10))

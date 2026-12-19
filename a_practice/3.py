@@ -1,8 +1,15 @@
-class Demo:
-    def __setattr__(self, key, value):
-        print(key, value)
-        self.__dict__[key] = value
+# from openai import OpenAI
 
-d = Demo()
+# client = OpenAI()
 
-d.name = "Himanshu"
+# user_prompt = input("Prompt: ")
+# system_prompt = "Limit your answer to one sentence. Pretend you're a cat."
+
+# response = client.responses.create(
+#     input=user_prompt,
+#     instructions=system_prompt,
+#     model="gpt-5"
+# )
+
+# print(response.output_text)
+print(chr(93))
